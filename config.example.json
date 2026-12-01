@@ -1,0 +1,130 @@
+{
+ "partner": "SAXYD",
+ "area": "SAXYD",
+ "mac": "",
+ "stbid": "",
+ "model": "ZXV10 B860C3",
+ "manufacturer": "ZTE Corporation",
+ "apk_version": "4.3.72",
+ "app_version_code": "4372",
+ "rom_version": "0300.110.2506",
+ "portal": "",
+ "user_agent": "okhttp/3.8.1",
+ "listen": "0.0.0.0:8088",
+ "public_base": "http://192.168.2.1:8088",
+ "cache_ttl": 600,
+ "epg_days": [
+  -1,
+  0,
+  1
+ ],
+ "replay_channels": [],
+ "max_programs_per_channel": 12,
+ "harvest": false,
+ "gitv_token": "",
+ "access_token": "",
+ "max_total_replay": 1500,
+ "live_m3u_source": "",
+ "msd_lite_base": "http://192.168.2.1:7088",
+ "iptv_src_ip": "",
+ "cdn_hosts": [
+  "dbiptv.sn.chinamobile.com"
+ ],
+ "extra_channels": [
+  {
+   "name": "CCTV-2",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226195/index.m3u8"
+  },
+  {
+   "name": "CCTV-3",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226397/index.m3u8"
+  },
+  {
+   "name": "CCTV-4",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226191/index.m3u8"
+  },
+  {
+   "name": "CCTV-4K",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227140/index.m3u8"
+  },
+  {
+   "name": "CCTV-5",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226395/index.m3u8"
+  },
+  {
+   "name": "CCTV-6",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226393/index.m3u8"
+  },
+  {
+   "name": "CCTV-8",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226391/index.m3u8"
+  },
+  {
+   "name": "CCTV-13",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226233/index.m3u8"
+  },
+  {
+   "name": "CCTV-16",
+   "group": "单播-央视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226921/index.m3u8"
+  },
+  {
+   "name": "湖南卫视",
+   "group": "单播-卫视",
+   "url": "http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001042/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+  },
+  {
+   "name": "浙江卫视",
+   "group": "单播-卫视",
+   "url": "http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001026/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+  },
+  {
+   "name": "北京卫视4K",
+   "group": "单播-卫视",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227112/index.m3u8"
+  },
+  {
+   "name": "陕西卫视",
+   "group": "单播-本地",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225821/index.m3u8"
+  },
+  {
+   "name": "西安新闻综合",
+   "group": "单播-本地",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226366/1.m3u8"
+  },
+  {
+   "name": "西安都市",
+   "group": "单播-本地",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226367/1.m3u8"
+  },
+  {
+   "name": "西安影视",
+   "group": "单播-本地",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226369/1.m3u8"
+  },
+  {
+   "name": "西安丝路",
+   "group": "单播-本地",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226370/1.m3u8"
+  },
+  {
+   "name": "陕西新闻资讯",
+   "group": "单播-本地",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/1.m3u8"
+  }
+ ],
+ "authd_autostart": true,
+ "authd_interval": 10800,
+ "authd_iface": "eth3",
+ "authd_src_ip": "",
+ "authd_push": ""
+}

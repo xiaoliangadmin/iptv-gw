@@ -1,0 +1,15 @@
+# 运行时配置与状态（含设备身份与 token，绝不入库）
+config.json
+state.json
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+*.bak.*
+
+# 抓包与真机原始数据
+*.pcap
+*.pcapng
+option60*.txt
+!samples/option60.example.txt

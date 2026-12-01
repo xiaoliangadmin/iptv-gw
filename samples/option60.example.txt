@@ -1,0 +1,9 @@
+# DHCP option60 示例（中兴 B860 系列机顶盒，已脱敏，共 61 字节）
+#
+# 结构：4 字节厂商前缀 + 1 字节 0x01 + 16 字节 ASCII 序列号 + 40 字节校验/HMAC
+#      00001f39 | 01 | <16 字节序列号 hex> | <40 字节校验 hex>
+#
+# 真实值只能自己抓：在光猫/路由器上抓 DHCP Discover/Request，取 option 60 原始字节，
+# 转成小写 hex、去掉冒号和空格，粘到下面替换占位符。
+
+61 bytes  00001f39 01 {{STB_SN_16BYTES_ASCII_HEX}} {{40_BYTES_CHECKSUM_HEX}}

@@ -1,0 +1,21 @@
+services:
+  iptv-gw:
+    image: iptv-gw:latest
+    build: .
+    container_name: iptv-gw
+    restart: unless-stopped
+    # 必须用 host 网络：要复用路由器上已有的 IPTV 策略路由
+    network_mode: host
+    cap_add:
+      - NET_RAW      # tcpdump 抓 token
+      - NET_ADMIN
+    volumes:
+      - ./config.json:/app/config.json
+      - ./state.json:/app/state.json
+    environment:
+      - TZ=Asia/Shanghai
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

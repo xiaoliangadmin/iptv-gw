@@ -1,0 +1,115 @@
+#EXTM3U url-tvg="http://192.168.2.1:8088/epg.xml" x-tvg-url="http://192.168.2.1:8088/epg.xml"
+#EXTINF:-1 tvg-id="CCTV-1-HD" tvg-name="CCTV-1 综合" tvg-chno="3" group-title="央视",CCTV-1 综合
+http://192.168.2.1:7088/rtp/239.10.3.34:9000
+#EXTINF:-1 tvg-id="G_CCTV-10-HD" tvg-name="CCTV-10 科教" tvg-chno="4" group-title="央视",CCTV-10 科教
+http://192.168.2.1:7088/rtp/239.10.3.39:9000
+#EXTINF:-1 tvg-id="G_CCTV-11-HQ" tvg-name="CCTV-11 戏曲" tvg-chno="5" group-title="央视",CCTV-11 戏曲
+http://192.168.2.1:7088/rtp/239.10.3.7:9000
+#EXTINF:-1 tvg-id="G_CCTV-12-HD" tvg-name="CCTV-12 社会与法" tvg-chno="6" group-title="央视",CCTV-12 社会与法
+http://192.168.2.1:7088/rtp/239.10.3.40:9000
+#EXTINF:-1 tvg-id="G_CCTV-14-HD" tvg-name="CCTV-14 少儿" tvg-chno="7" group-title="央视",CCTV-14 少儿
+http://192.168.2.1:7088/rtp/239.10.3.41:9000
+#EXTINF:-1 tvg-id="G_CCTV-15" tvg-name="CCTV-15 音乐" tvg-chno="8" group-title="央视",CCTV-15 音乐
+http://192.168.2.1:7088/rtp/239.10.3.11:9000
+#EXTINF:-1 tvg-id="G_CCTV-17" tvg-name="CCTV-17 农业农村" tvg-chno="9" group-title="央视",CCTV-17 农业农村
+http://192.168.2.1:7088/rtp/239.10.3.83:9000
+#EXTINF:-1 tvg-id="G_CCTV-2-HD" tvg-name="CCTV-2 财经" tvg-chno="10" group-title="央视",CCTV-2 财经
+http://192.168.2.1:7088/rtp/239.10.3.35:9000
+#EXTINF:-1 tvg-id="G_CCTV-3-HD" tvg-name="CCTV-3 综艺" tvg-chno="11" group-title="央视",CCTV-3 综艺
+http://192.168.2.1:7088/rtp/239.10.3.85:9000
+#EXTINF:-1 tvg-id="G_CCTV-4-HD" tvg-name="CCTV-4 中文国际" tvg-chno="12" group-title="央视",CCTV-4 中文国际
+http://192.168.2.1:7088/rtp/239.10.3.3:9000
+#EXTINF:-1 tvg-id="G_CCTV-5-HD" tvg-name="CCTV-5 体育" tvg-chno="13" group-title="央视",CCTV-5 体育
+http://192.168.2.1:7088/rtp/239.10.3.86:9000
+#EXTINF:-1 tvg-id="G_CCTV-5PLUS" tvg-name="CCTV-5+ 体育赛事" tvg-chno="14" group-title="央视",CCTV-5+ 体育赛事
+http://192.168.2.1:7088/rtp/239.10.3.36:9000
+#EXTINF:-1 tvg-id="G_CCTV-6-HD" tvg-name="CCTV-6 电影" tvg-chno="15" group-title="央视",CCTV-6 电影
+http://192.168.2.1:7088/rtp/239.10.3.87:9000
+#EXTINF:-1 tvg-id="G_CCTV-7-HD" tvg-name="CCTV-7 国防军事" tvg-chno="16" group-title="央视",CCTV-7 国防军事
+http://192.168.2.1:7088/rtp/239.10.3.37:9000
+#EXTINF:-1 tvg-id="G_CCTV-8-HD" tvg-name="CCTV-8 电视剧" tvg-chno="17" group-title="央视",CCTV-8 电视剧
+http://192.168.2.1:7088/rtp/239.10.3.88:9000
+#EXTINF:-1 tvg-id="G_CCTV-9-HD" tvg-name="CCTV-9 记录" tvg-chno="18" group-title="央视",CCTV-9 记录
+http://192.168.2.1:7088/rtp/239.10.3.38:9000
+#EXTINF:-1 tvg-id="G_CETV-1" tvg-name="CETV-1" tvg-chno="19" group-title="央视",CETV-1
+http://192.168.2.1:7088/rtp/239.10.3.71:9000
+#EXTINF:-1 tvg-id="G_CCTV-NEWS" tvg-name="CGTN" tvg-chno="20" group-title="央视",CGTN
+http://192.168.2.1:7088/rtp/239.10.3.33:9000
+#EXTINF:-1 tvg-id="DNWS" tvg-name="东南卫视" tvg-chno="21" group-title="卫视",东南卫视
+http://192.168.2.1:7088/rtp/239.10.3.24:9000
+#EXTINF:-1 tvg-id="DFWS-HD" tvg-name="东方卫视" tvg-chno="22" group-title="卫视",东方卫视
+http://192.168.2.1:7088/rtp/239.10.3.43:9000
+#EXTINF:-1 tvg-id="G_NEIMENGGU-CQ" tvg-name="内蒙古卫视" tvg-chno="23" group-title="卫视",内蒙古卫视
+http://192.168.2.1:7088/rtp/239.10.3.57:9000
+#EXTINF:-1 tvg-id="G_NONGLIN" tvg-name="农林卫视" tvg-chno="24" group-title="卫视",农林卫视
+http://192.168.2.1:7088/rtp/239.10.3.81:9000
+#EXTINF:-1 tvg-id="BTV-1" tvg-name="北京卫视" tvg-chno="25" group-title="卫视",北京卫视
+http://192.168.2.1:7088/rtp/239.10.3.42:9000
+#EXTINF:-1 tvg-name="厦门卫视" tvg-chno="26" group-title="卫视",厦门卫视
+http://192.168.2.1:7088/rtp/239.10.3.65:9000
+#EXTINF:-1 tvg-id="G_JILIN" tvg-name="吉林卫视" tvg-chno="27" group-title="卫视",吉林卫视
+http://192.168.2.1:7088/rtp/239.10.3.19:9000
+#EXTINF:-1 tvg-id="SCWS" tvg-name="四川卫视" tvg-chno="28" group-title="卫视",四川卫视
+http://192.168.2.1:7088/rtp/239.10.3.28:9000
+#EXTINF:-1 tvg-id="TJWS" tvg-name="天津卫视" tvg-chno="29" group-title="卫视",天津卫视
+http://192.168.2.1:7088/rtp/239.10.3.50:9000
+#EXTINF:-1 tvg-id="G_ANHUI-HD" tvg-name="安徽卫视" tvg-chno="30" group-title="卫视",安徽卫视
+http://192.168.2.1:7088/rtp/239.10.3.45:9000
+#EXTINF:-1 tvg-id="SDWS" tvg-name="山东卫视" tvg-chno="31" group-title="卫视",山东卫视
+http://192.168.2.1:7088/rtp/239.10.3.46:9000
+#EXTINF:-1 tvg-id="SXWS" tvg-name="山西卫视" tvg-chno="32" group-title="卫视",山西卫视
+http://192.168.2.1:7088/rtp/239.10.3.32:9000
+#EXTINF:-1 tvg-id="GDWS-HD" tvg-name="广东卫视" tvg-chno="33" group-title="卫视",广东卫视
+http://192.168.2.1:7088/rtp/239.10.3.51:9000
+#EXTINF:-1 tvg-id="GXWS" tvg-name="广西卫视" tvg-chno="34" group-title="卫视",广西卫视
+http://192.168.2.1:7088/rtp/239.10.3.64:9000
+#EXTINF:-1 tvg-id="G_XINJIANG" tvg-name="新疆卫视" tvg-chno="35" group-title="卫视",新疆卫视
+http://192.168.2.1:7088/rtp/239.10.3.61:9000
+#EXTINF:-1 tvg-id="G_JIANGSU-HD" tvg-name="江苏卫视" tvg-chno="36" group-title="卫视",江苏卫视
+http://192.168.2.1:7088/rtp/239.10.3.44:9000
+#EXTINF:-1 tvg-id="G_JIANGXI-HD" tvg-name="江西卫视" tvg-chno="37" group-title="卫视",江西卫视
+http://192.168.2.1:7088/rtp/239.10.3.56:9000
+#EXTINF:-1 tvg-id="G_HEBEI" tvg-name="河北卫视" tvg-chno="38" group-title="卫视",河北卫视
+http://192.168.2.1:7088/rtp/239.10.3.31:9000
+#EXTINF:-1 tvg-id="G_HENAN-CQ" tvg-name="河南卫视" tvg-chno="39" group-title="卫视",河南卫视
+http://192.168.2.1:7088/rtp/239.10.3.26:9000
+#EXTINF:-1 tvg-id="G_ZHEJIANG" tvg-name="浙江卫视" tvg-chno="40" group-title="卫视",浙江卫视
+http://192.168.2.1:7088/rtp/239.10.3.48:9000
+#EXTINF:-1 tvg-id="LYWS" tvg-name="海南卫视" tvg-chno="41" group-title="卫视",海南卫视
+http://192.168.2.1:7088/rtp/239.10.3.63:9000
+#EXTINF:-1 tvg-id="SZWS-HD" tvg-name="深圳卫视" tvg-chno="42" group-title="卫视",深圳卫视
+http://192.168.2.1:7088/rtp/239.10.3.47:9000
+#EXTINF:-1 tvg-id="G_HUBEI-HD" tvg-name="湖北卫视" tvg-chno="43" group-title="卫视",湖北卫视
+http://192.168.2.1:7088/rtp/239.10.3.54:9000
+#EXTINF:-1 tvg-id="HNWS-HD" tvg-name="湖南卫视" tvg-chno="44" group-title="卫视",湖南卫视
+http://192.168.2.1:7088/rtp/239.10.3.53:9000
+#EXTINF:-1 tvg-id="G_GANSU" tvg-name="甘肃卫视" tvg-chno="45" group-title="卫视",甘肃卫视
+http://192.168.2.1:7088/rtp/239.10.3.62:9000
+#EXTINF:-1 tvg-id="G_XIZANG-HD" tvg-name="西藏卫视" tvg-chno="46" group-title="卫视",西藏卫视
+http://192.168.2.1:7088/rtp/239.10.3.60:9000
+#EXTINF:-1 tvg-id="G_GUIZHOU" tvg-name="贵州卫视" tvg-chno="47" group-title="卫视",贵州卫视
+http://192.168.2.1:7088/rtp/239.10.3.18:9000
+#EXTINF:-1 tvg-id="G_LIAONING-HD" tvg-name="辽宁卫视" tvg-chno="48" group-title="卫视",辽宁卫视
+http://192.168.2.1:7088/rtp/239.10.3.49:9000
+#EXTINF:-1 tvg-id="G_CHONGQING" tvg-name="重庆卫视" tvg-chno="49" group-title="卫视",重庆卫视
+http://192.168.2.1:7088/rtp/239.10.3.30:9000
+#EXTINF:-1 tvg-id="G_SHANXI" tvg-name="陕西卫视" tvg-chno="50" group-title="卫视",陕西卫视
+http://192.168.2.1:7088/rtp/239.10.3.72:9000
+#EXTINF:-1 tvg-id="HLJWS-HD" tvg-name="黑龙江卫视" tvg-chno="51" group-title="卫视",黑龙江卫视
+http://192.168.2.1:7088/rtp/239.10.3.52:9000
+#EXTINF:-1 tvg-id="G_XIANJIAOYU" tvg-name="西安教育台" tvg-chno="52" group-title="陕西本地",西安教育台
+http://192.168.2.1:7088/rtp/239.10.3.95:9000
+#EXTINF:-1 tvg-id="G_XIAN-1" tvg-name="西安-1" tvg-chno="53" group-title="陕西本地",西安-1
+http://192.168.2.1:7088/rtp/239.10.3.100:9000
+#EXTINF:-1 tvg-id="G_SHANXI-7" tvg-name="陕西七套" tvg-chno="54" group-title="陕西本地",陕西七套
+http://192.168.2.1:7088/rtp/239.10.3.79:9000
+#EXTINF:-1 tvg-id="G_SHANXI-5" tvg-name="陕西五套" tvg-chno="55" group-title="陕西本地",陕西五套
+http://192.168.2.1:7088/rtp/239.10.3.77:9000
+#EXTINF:-1 tvg-id="G_SHANXI-1" tvg-name="陕西一套" tvg-chno="56" group-title="陕西本地",陕西一套
+http://192.168.2.1:7088/rtp/239.10.3.73:9000
+#EXTINF:-1 tvg-id="G_SHANXI-3" tvg-name="陕西三套" tvg-chno="57" group-title="陕西本地",陕西三套
+http://192.168.2.1:7088/rtp/239.10.3.75:9000
+#EXTINF:-1 tvg-id="G_SHANXI-8" tvg-name="陕西八套" tvg-chno="58" group-title="陕西本地",陕西八套
+http://192.168.2.1:7088/rtp/239.10.3.80:9000
+#EXTINF:-1 tvg-id="G_SHANXI-2" tvg-name="陕西二套" tvg-chno="59" group-title="陕西本地",陕西二套
+http://192.168.2.1:7088/rtp/239.10.3.74:9000
